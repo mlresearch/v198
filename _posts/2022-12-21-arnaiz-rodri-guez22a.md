@@ -39,7 +39,7 @@ bibtex_author: Arnaiz-Rodr{\'\i}guez, Adri{\'a}n and Begga, Ahmed and Escolano, 
   and Oliver, Nuria M
 author:
 - given: Adrián
-  family: Arnaiz-Rodrı́guez
+  family: Arnaiz-Rodríguez
 - given: Ahmed
   family: Begga
 - given: Francisco
