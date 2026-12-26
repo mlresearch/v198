@@ -9,8 +9,8 @@ abstract: 'Graph Neural Networks (GNNs) have been shown to achieve competitive r
   fail to preserve the global topology of the graph, are neither differentiable nor
   inductive, and require the tuning of hyper-parameters. In this paper, we propose
   DiffWire, a novel framework for graph rewiring in MPNNs that is principled, fully
-  differentiable and parameter-free by leveraging the Lov{á}sz bound. The proposed
-  approach provides a unified theory for graph rewiring by proposing two new, complementary
+  differentiable and parameter-free by leveraging the Lovász bound. The proposed approach
+  provides a unified theory for graph rewiring by proposing two new, complementary
   layers in MPNNs: CT-Layer, a layer that learns the commute times and uses them as
   a relevance function for edge re-weighting; and GAP-Layer, a layer to optimize the
   spectral gap, depending on the nature of the network and the task at hand. We empirically
